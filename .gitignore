@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Telegram session files & backups - NEVER commit these
+*.session
+*.session-shm
+*.session-wal
+sessions/
+zips/
+downloads/
+*.log
